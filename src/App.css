@@ -1,0 +1,98 @@
+html, body, head, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: system-ui, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body {
+    padding-top: 20px !important;
+}
+
+a {
+    color: #90caf9;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+table {
+    background-color: #1e1e1e;
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+table td,
+table th {
+    border: 1px solid #333;
+    padding: 8px 12px;
+    color: #e0e0e0;
+    text-align: left;
+}
+
+table tr:hover {
+    background-color: #2a2a2a;
+}
+
+.ui.header {
+    color: #e0e0e0 !important;
+}
+
+.ui.container,
+.ui.form,
+.ui.checkbox label,
+.ui.input input,
+p, label {
+    color: #e0e0e0 !important;
+}
+
+.ui.divider {
+    border-top: 1px solid #333 !important;
+}
+
+.ui.input input,
+.ui.form textarea {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.ui.checkbox label {
+    color: #e0e0e0 !important;
+}
+
+.ui.primary.button {
+    background-color: #1976d2 !important;
+    color: #fff !important;
+}
+.ui.primary.button:hover {
+    background-color: #1565c0 !important;
+}
+
+.ui.table {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.ui.table thead th {
+    background-color: #2a2a2a !important;
+    color: #e0e0e0 !important;
+    border-bottom: 1px solid #444 !important;
+}
+
+.ui.table tbody td {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border-top: 1px solid #333 !important;
+}
+
+.ui.table tr:hover {
+    background-color: #2a2a2a !important;
+}
